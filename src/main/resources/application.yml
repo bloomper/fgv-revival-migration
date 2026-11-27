@@ -1,0 +1,22 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+    log-startup-info: false
+
+migration:
+  # The guide as a Word document, read by propose
+  docx: ${GUIDE_DOCX:FGV_JK_Nyuppsättningsguide_v5.docx}
+  # The proposal (work/guide.json) and what the server answered (work/results/)
+  work-root: ${WORK_ROOT:./work}
+  # Keycloak's token endpoint and the client fgv-revival-migration (USER and SUPER_ADMIN on fgv-revival)
+  token-url: ${KEYCLOAK_TOKEN_URL:https://auth.fgv.local.nu:8443/auth/realms/fgv/protocol/openid-connect/token}
+  client-id: ${KEYCLOAK_CLIENT_ID:fgv-revival-migration}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET:}
+  # Nyuppsättning's GraphQL API
+  graphql-url: ${REVIVAL_GRAPHQL_URL:https://api.revival.fgv.local.nu:8443/api/graphql}
+
+logging:
+  level:
+    root: warn
+    nu.fgv.revival.migration: info

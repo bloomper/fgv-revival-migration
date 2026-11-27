@@ -1,0 +1,1490 @@
+{
+  "_source" : "FGV_JK_Nyuppsättningsguide_v5.docx",
+  "_warnings" : [ {
+    "code" : "UNKNOWN_LABEL",
+    "chapter" : "B. Boka lokaler och lägg fast er tidslinje",
+    "section" : "Kalaslokal",
+    "detail" : "Om kalaset"
+  }, {
+    "code" : "IMAGE",
+    "chapter" : "B. Boka lokaler och lägg fast er tidslinje",
+    "section" : "Tidslinjen",
+    "detail" : null
+  }, {
+    "code" : "UNKNOWN_LABEL",
+    "chapter" : "D. Nu kan ni ta det lugnare: bygg organisationen",
+    "section" : "Första och andra direktionsmötet",
+    "detail" : "Checklista för mötet"
+  }, {
+    "code" : "UNKNOWN_LABEL",
+    "chapter" : "D. Nu kan ni ta det lugnare: bygg organisationen",
+    "section" : "Betalningsalternativ",
+    "detail" : "Swish"
+  }, {
+    "code" : "UNKNOWN_LABEL",
+    "chapter" : "D. Nu kan ni ta det lugnare: bygg organisationen",
+    "section" : "Betalningsalternativ",
+    "detail" : "BankGiro"
+  } ],
+  "introduction" : [ {
+    "sv" : "**Kontinuitetsguide: Nyuppsättning av ett Chalmersspex**",
+    "en" : null,
+    "_skip" : null,
+    "_note" : "On the title page? Set \"_skip\": true to leave it out of the introduction"
+  }, {
+    "sv" : "*Version 5\\_Dan Engström 2026-09-19*",
+    "en" : null,
+    "_skip" : null,
+    "_note" : "On the title page? Set \"_skip\": true to leave it out of the introduction"
+  }, {
+    "sv" : "Ni funderar alltså över nyuppsättning av ert gamla Chalmersspex? Grattis\\! Ni har några månader av hårt arbete och många skratt framför er. Den här guiden är till för er, direktionen för nyuppsättning av ett gammalt Chalmersspex. Den bygger på erfarenheter från flera tidigare nyuppsättningar (bland annat Snorre 2022, Nostradamus 2023 och Nobel 2026), samt på tidigare praxis inom FGV och Jubileumskommittén (JK).",
+    "en" : null,
+    "_skip" : null,
+    "_note" : null
+  }, {
+    "sv" : "Guiden är omstrukturerad i kronologisk, processinriktad ordning: kapitlen följer i stort den ordning saker faktiskt behöver göras i, så att direktionen kan slå upp rätt avsnitt när behovet uppstår. Det kan väl ända vara en god idé att läsa igenom hela guiden en gång tidigt. Varje kapitel innehåller praktiska tips, formella krav som gäller alla nyuppsättningar, sådant som varierar från gång till gång och som varje ny direktion behöver ta reda på och fylla i själva.",
+    "en" : null,
+    "_skip" : null,
+    "_note" : null
+  }, {
+    "sv" : "**Utgångspunkt: resan är minst lika viktig som resultatet**",
+    "en" : null,
+    "_skip" : null,
+    "_note" : null
+  }, {
+    "sv" : "Det är lätt att tro att en nyuppsättning enbart handlar om att återskapa en bra föreställning. Men för de flesta som är med är den största behållningen tiden ni delar under själva processen: uppstartsträffen, kickoffen, rephelgerna, internkalasen på lördagskvällarna, snarare än enbart publikens reaktion på resultatet på scenen. Föreställningarna är kröningen av det gemensamma arbetet och ni vill säkert hålla den höga ambitionsnivå Chalmersspexet är känt för, men det är resan dit, tiden ni faktiskt är tillsammans, som bär det största värdet. Låt gärna den tanken styra hur ni lägger upp helgerna.",
+    "en" : null,
+    "_skip" : null,
+    "_note" : null
+  } ],
+  "chapters" : [ {
+    "title" : {
+      "sv" : "A. Först: godkännande och tajmning från JK och FGV",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "Innan något annat görs behöver ni klartecken från att ni får göra en nyuppsättning, och en ungefärlig uppfattning om när. Det är viktigt tidigt, eftersom nyuppsättningar får inte krockar med varandra eller med årets sittande spex.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "Ni börjar med att kontakta Föreningen Gamla Västar FGV. Deras uppdrag är i stort att dokumentera Chalmersspexet och stötta fortsatt utveckling av spexverksamheten, genom att tillhandahålla resurser, erfarenhet och strukturellt stöd. JK (Jubileumskommittén) är en egen ideell förening som administreras av FGV, och dess uppgift är specifikt att hantera jubileer och nyuppsättningar av Chalmersspexet. Det är JK som är er huvudkontakt och det är där beslutet om nyuppsättningar ligger.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Kontakt med FGV och JK sker i första hand via respektive förenings ordförande. Aktuell sammansättning av FGV:s styrelse finns listad på fgv.nu.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Mycket kan skötas via sms och mejl, men det är bra om direktionen (typiskt directeuren) även deltar på några styrelsemöten.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "FGV kan hjälpa till med kontaktvägar till årets sittande spex och till tidigare spexare från originaluppsättningen. Stör sittande spex så lite som möjligt, och gå gärna genom FGV och JK, åtminstone i början.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Förankra idén brett och tidigt: hos direktionen, hos övriga gamla västar från originaluppsättningen, och hos JK/FGV.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Engagera gärna andra gamla västar om någon i originalensemblen/direktionen inte kan eller vill delta.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Hitta gärna någon, troligen inom JK eller FGV, som själv har erfarenhet av tidigare nyuppsättningar. Den personen kan ge vägledning, kontakter, och tillgång till dokument som tidigare nyuppsättningar tagit fram, typiskt budgetar och ekonomisk uppföljning.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Samarbeta med sittande spex tidigt för att dela resurser (scen, ljus, ljud, förråd). Låt sittande spex bestämma hur de vill kommunicera, men kom ihåg att de har ett spex att skapa och driva, och det är årets spex som äger resurserna. Deras behov går alltid före era.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Nyuppsättningen, inklusive ungefärlig tidpunkt, ska förankras och godkännas av JK och FGV innan arbetet startar på allvar och innan lokalbokningar görs.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ ]
+  }, {
+    "title" : {
+      "sv" : "B. Boka lokaler och lägg fast er tidslinje",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "Så snart ni har klartecken är nästa steg att boka föreställningslokal och kalaslokal, de blir ofta bokade ett år i förväg. Lägg samtidigt upp hur ni vill att er tidslinje ska se ut.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ {
+      "title" : {
+        "sv" : "Allmänt om lokalbokning",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Om man är student kan man boka Chalmers lokaler själv, via chalmersstudentkar.se/bokning/, via chalmers.se (sidan om att boka lokaler och grupprum) och via timeedit.net/chalmers.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Föreställningslokal",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Chalmers kårhus (RunAn), fördelar: kostnadseffektiv, flexibel med tider, lättare att boka via kåren/sittande spex, kan ibland användas gratis under obokade rephelger vid gott samarbete med sittande spex. Mycket god förankring på Chalmers campus.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Chalmers kårhus (RunAn), nackdelar: kräver van hantering av professionell teknisk utrustning eftersom spexet normalt kör med mikrofon. Saknar den historiska/nostalgiska förankring som Stenhammarsalen har för äldre spexare.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Konserthuset (Stenhammarsalen), fördelar: historisk och nostalgisk förankring, professionell miljö med god akustik och teknisk utrustning.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Konserthuset (Stenhammarsalen), nackdelar: mycket dyr (fast avgift för åtta timmar, extra timmar faktureras separat, tekniker krävs på plats). Administrationen har historiskt varit sträng och mindre tillmötesgående, med klagomål på att spexet varit för livligt. Det har förekommit problem med biljetthanteringen (bl.a. dubbelbokningar) och tveksam tillgänglighet över tid.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Valet av lokal görs från fall till fall, det finns inga självklara val, och det kan löna sig att undersöka fler alternativ än RunAn och Stenhammarsalen. RunAn ger fördelen av att vara på Chalmersområdet, och till kårpris om lokalen bokas genom sittande Chalmersspex, kan man inte boka den vägen finns risk att priset stiger och närmar sig Stenhammarsalens kostnadsläge. Många äldre spexare uppskattar Stenhammarsalen av sentimentala skäl, men den är dyr och svårarbetad.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Lokal för både föreställning och kalas ska bokas ett år i förväg.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Kalaslokal",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "**Om kalaset**",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : "The label \"Om kalaset\" of the list below; its items are TEXT. Make it bold, or retype the list"
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Kalaset behöver ofta subventioneras med intäkter från föreställningsbiljetter, så ett mindre kalas betyder bättre ekonomi. Ha det i åtanke redan när ni väljer kalaslokal och kapacitet.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "250 personer är ett stort kalas, och troligen ungefär taket för att det ska förbli roligt.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Många vill gå på kalaset. Se till att redan tidigt ha en plan för vem som ska få gå, innan platsantalet blir en akut fråga.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Kalaset är en lika stor apparat att organisera som själva föreställningen under föreställningshelgen, räkna med stor insats i planering och bemanning.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Kontrollera alkoholregler/sprittillstånd i vald lokal, vissa Chalmers-lokaler har sprittillstånd som begränsar möjligheten att ta med egen dryck.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "En lokal utan sprittillstånd (t.ex. Aptitgården i Gårda) gör det möjligt att ta med egen dryck till ett slutet sällskap, vilket kan sänka kostnaden betydligt, men kräver att man vet exakt vilka som kommer och har köpt in spriten gemensamt i förväg.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Vid gemensamt inköp av sprit finns en avvägning: att köpa utomlands (t.ex. i Tyskland) blir billigare per flaska, men allt överblivet måste hanteras internt efteråt. Att köpa via Systembolaget är dyrare, men det som blir över går att lämna tillbaka mot pengarna tillbaka.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Kårrestaurangen, Volvofoajén, Wijkanders och Hyllan bokas alla genom Chalmers Konferens & Restauranger, se nedan.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Kårrestaurangen, Volvofoajén, Wijkanders och Hyllan",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Bokas genom Chalmers Konferens & Restauranger: https://www.chalmerskonferens.se/motas-uppleva/konferens-event/",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Chalmers studentkårs Restaurang AB arbetar för Chalmers studenter, så om man bokar oberoende av Chalmers studentkår, som en nyuppsättning kan behöva göra, blir priset tydligt högre.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Vill man ha det lägre Chalmers-priset behöver det vara Chalmersspexet som bokar och får fakturan. Även om det kan te sig lätt gjort är det inte självklart att göra så, det är både en fråga om vad kåren tycker och vad årets spex tycker. Kolla med årets directeur, casseur och gärna med FGV vad som är det senaste i denna fråga.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Tidslinjen",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Nedan är ett generaliserat exempel på upplägg, sammanställt från några tidigare spex (Snorre, Nostradamus och Nobel). Detaljerna (exakta datum, hur många veckor innan) skiljer sig alltid från spex till spex, men grundstrukturen, en tidig informell träff, en kickoff, tre rephelger som ligger tätare ju närmare premiären man kommer, och en avslutande föreställningshelg, visade sig fungera bra.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "*Exempel på tidplan för nyuppsättning*",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Typiskt upplägg: en tidig informell uppstartsträff, en kickoff, tre rephelger och en föreställningshelg, och eventuellt en efterföljande turnéhelg om ni orkar (se kapitel I).",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Snorre och Nobels upplägg: digital träff ca 4,5 månader innan premiär, uppstartshelg (halvdag, titta i förråd, äta ihop, helst med hela ensemblen) ca 3,5 månader innan, rephelg 6 veckor innan, rephelg 3 veckor innan och genrepshelg 1 vecka innan föreställningen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Om nni har höstföreställningar är det inte så dumt med en tidig, avspänd AW eller fika på våren före kickoffen, bara för att börja umgås igen, helt utan agenda eller krav på förberedelse. Från och med första rephelgen är det praktiskt att nyuppsättningen börjar stå för mat och en omgång dricka per tillfälle, snarare än att alla betalar för sig själva som under de tidigaste träffarna.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Sittande spex directeur är oftast den som lägger huvudplaneringen för nästa års spex, redan under hösten året innan. Det innebär att nyuppsättningens tidslinje ofta löper parallellt med nästa års spex snarare än det innevarande. Håll därför god kontakt både med sittande spex directeur och med nästa års tillträdande direktör/spexledning, så att er tidslinje stämmer med rätt årgång.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Var beredd på att justera planen, flexibilitet är en framgångsfaktor.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    } ]
+  }, {
+    "title" : {
+      "sv" : "C. Sätt budgeten",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "Bygg en budget tidigt, samtidigt som ni lägger upp tidplanen och undersöker pris och tillgänglighet för lokaler för kalas och föreställning. Den är er kompass för era beslut under tiden ni arbetar. Budgeten styr var ni kan spela, hur stort kalas ni har råd med, vilken ambitionsnivå som är rimlig, så ta fram den innan ni går vidare i detaljplaneringen.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Upprätta en detaljerad budget tidigt och håll noga koll på utgifterna löpande. Sätt av en buffert för oväntade kostnader. Titta i tidigare nyuppsättningars budgetar vilka poster ni bör ha med, och ungefär vilka nivåer det är frågan om.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Kan man göra en konservativ budget som bär även en högre kostnad behöver nyuppsättningen inte vara beroende av att man måste boka RunAn och restaurangen genom årets spex.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Typiskt startkapital/lån från FGV är 10 000 kr, och deltagaravgiften för varje väst i nyuppsättningar brukar ligga på 1000 till 1500 kr per deltagare. Exakt belopp beslutas i samråd med JK/FGV för respektive nyuppsättning.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Ta tidigt ställning till om ni vill erbjuda resebidrag till spexare som behöver resa långt för att delta. Det är inget måste, men det är lättare att bestämma och kommunicera det i budgetskedet än att improvisera fram det senare.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Budget ska upprättas av direktionen innan ni börjar dra kostnader.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ ]
+  }, {
+    "title" : {
+      "sv" : "D. Nu kan ni ta det lugnare: bygg organisationen",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "När lokaler, tidslinje och budget är på plats är det dags att sätta organisation och administration i detalj.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ {
+      "title" : {
+        "sv" : "Första och andra direktionsmötet",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Håll ett första direktionsmöte där ni pratar gamla minnen och nöjer er med att löst diskutera förutsättningarna för en nyuppsättning. Dela upp eventuell arbetsuppgifter ni ser framför er redan nu.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Vid andra mötet är det dags att prata ihop er om bemanning, organisation, ekonomisk administration, repetitioner, inventering, kommunikation och samverkan med sittande spex (se checklista nedan).",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "**Checklista för mötet**",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : "The label \"Checklista för mötet\" of the list below; its items are TEXT. Make it bold, or retype the list"
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Organisation: roller/ansvar inom direktionen, förankring med originalvästarna. Om någon saknas leds arbetet av directeuren, men förslagsvis ger man mandat till regissör för ensemblen, producent för orkestern och scenmästare för detaljen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Ekonomi: firmatecknare, bokföringsrutin, medlemsavgifter till FGV, sponsring, riskgenomgång.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Repetitioner: lokalbehov (stora och små lokaler), bokningsansvar.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Inventering: manus, noter, rekvisita, kostymer, smink, fonder, vad finns och vad behöver kompletteras.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Kommunikation och dokumentation: kommunikationsplan, dokumentationsplan för processen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Samverkan: sociala aktiviteter med årets spex, delade resurser.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Övriga frågor: go/no-go, datum för nästa möte och milstolpar.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Säkerställ tidigt att någon i direktionen har god kontakt med en eller ett par yngre spexare, gärna med koppling till årets ensemble. Det ger bättre kontakt med den yngre generationens spexare och publik, och bättre koll på hur saker fungerar i RunAn i dagsläget.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Dokumentera och följ upp att viktiga beslut, exempelvis i en beslutslogg online.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Starta en Google Drive för direktionen och en för hela spexet",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Bemanning: direction, detalj, ensemble och orkester",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Räkna inte med att få tillbaka hela originaluppsättningen på sina originalposter. Det vanliga mönstret är snarare att de flesta vill vara med men att man måste pussla lite med bemanningen med de som vill och kan, och att komplettera utifrån där det behövs.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Om någon i originaldirektionen inte kan eller vill ta sin gamla post, flytta gärna om roller mellan de som vill vara med, och hämta in någon utifrån (t.ex. från ett angränsande årtal av spexet) för den post ingen i originalgänget kan fylla.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Samma sak gäller detaljen: en assisterande scenmästare eller motsvarande, gärna någon känd för gruppen sedan tidigare, kan komplettera om en originalpost inte går att fylla internt.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "I ensemblen kan en rutinerad ensemblist (eller eventuellt en originalförfattare) kliva in i en roll som saknar originalensemblist. Tänk på att vilken stämma som den nya ensemblisten ska sjunga. Någon ensemblist som av medicinska eller andra skäl inte kan stå på scen kan ofta bidra på annat sätt, till exempel som assisterande regissör.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Om flera personer växlade av varandra på en post under originaluppsättningen (t.ex. flera regissörer), utse en person med helhetsansvar för nyuppsättningen i stället för att återskapa växlingen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "I orkestern kan en medlem som inte längre spelar sitt instrument ofta bidra i en annan funktion (t.ex. som assisterande producent), och saknade instrumentplatser kan fyllas med spexare från näraliggande årgångar.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Alternativ organisationsmodell: produktionschef, Sysslor och festkommitté",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Den klassiska direktionsmodellen (med bland annat en skivkommitté och en festdirecteur som ensam äger sitt område) bygger på en tid då reglerna på Chalmers var mer flexibla och man var mer van vid att själv se vad som behövde göras. Så ser det inte alltid ut längre: reglerna för att boka och rigga lokaler är strängare, improvisation på plats är svårare, och gruppen är inte längre van vid att aktivt upptäcka vem som behöver ett extra handtag. Konsekvensen blir lätt att enskilda västar får bära ett för stort jobb själva. Ett alternativ värt att överväga:",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Stryk skivkommittén som egen post i direktionen och inför i stället en produktionschef, med uppdraget att planera flöden, utrustning och bemanning inför varje tillfälle ni ses fysiskt (rephelger, föreställningshelg).",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Komplettera produktionschefen med Sysslare: en fri roll utan utpekat ansvarsområde, för de som vill vara med och hjälpa till men inte vill eller kan äga en hel post. Produktionschefen fördelar uppgifter till Sysslarna efter behov.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Ersätt en ensam festdirecteur med en festkommitté, av samma anledning: att dela upp ansvaret för kalasen på flera personer minskar risken att en enskild person blir ensam med en uppgift som egentligen kräver flera händer.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Det här är ett alternativ, inte ett krav. Det går att klara nyuppsättningar utmärkt med den klassiska modellen om gruppen är van vid att själv fördela arbete. Men om ni märker att enskilda poster riskerar att bli tunga att bära ensam, är produktionschef/Sysslare/festkommitté-modellen värd att pröva.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "JK:s styrelse och bankaccess",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "För att få tillgång till JK:s bankkonto behöver man vara invald i styrelsen. JK:s styrelse väljs årsvis vid ordinarie stämma. Om behov uppstår under året, t.ex. för att välja in fler ledamöter från nyuppsättningen, går det enkelt att hålla en extrastämma. Efter valet skickar JK:s ordförande in det justerade protokollet till Handelsbanken, så får de nya ledamöterna tillgång till bankkontot.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Ni får ett konto som är ert. Intäkter kommer oftast in till ett konto som hela JK delar på, så prata ihop er med JK om hur ni ska hantera överföringar av pengar som är era.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Nyuppsättningens directeur och casseur ska väljas in i JK:s styrelse för att kunna teckna firma och hantera ekonomin.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Firmatecknare ska vara formellt utsedda innan ekonomiska transaktioner påbörjas.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Fakturaadress",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Om sittande Chalmersspex redan har bokat något kan fakturor gå via dem, kontakta i så fall casseuren (se chalmersspexet.se). Undvik dock att belasta dem i onödan.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Diskussioner pågår löpande om vem som får beställa via Chalmers Studentkår och därmed få kårpris, och det är inte säkert att man kan gå via Chalmersspexet. Kontrollera alltid aktuellt läge med FGV eller Jubileumskommittén innan budget och fakturaväg bestäms.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Fakturaväg och budgetförutsättningar ska stämmas av med FGV/Jubileumskommittén innan de fastställs, eftersom villkoren för att beställa via kåren kan ändras.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Bokföring och underlag",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Genomför er bokföring löpande, t.ex. i ett enkelt Excel-ark per utgiftskategori, det underlättar både löpande uppföljning och slutredovisningen. Enkel bokföring räcker, samla kvitton på större utgifter.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Det finns ingen fast bokföringsmall, men flera exempel från tidigare nyuppsättningar går att få via Jubileumskommittén, FGV eller den erfarna kontakt som nämns i kapitel A.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Separat bokföring ska föras löpande av nyuppsättningen och senare granskas av FGV:s revisor.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Lån",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Ett eventuellt lån från FGV/JK ska betalas tillbaka efter avslutad nyuppsättning (se kapitel J, Stänga nyuppsättningen).",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Betalningsalternativ",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "**Swish**",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : "The label \"Swish\" of the list below; its items are TEXT. Make it bold, or retype the list"
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "En personlig Swish (gärna kopplad till en avsatt/gammal telefon om möjligt) används ofta som ersättning för den traditionella strecklistan och för löpande utgifter.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "**BankGiro**",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : "The label \"BankGiro\" of the list below; its items are TEXT. Make it bold, or retype the list"
+      }, {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Fakturor betalas normalt via Jubileumskommitténs bankkonto snarare än via ett separat BankGiro-nummer.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    } ]
+  }, {
+    "title" : {
+      "sv" : "E. Ordna tillgångar inför repetitionerna",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Inventera vad som finns i respektive förråd (kemihuset respektive samhällsbyggnadshuset) innan nytt köps in eller tillverkas.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Undersök accesser, nyckelkort till entréer och nycklar i god tid, det brukar ta tid att ordna och behövs innan de första rephelgerna. Accesser på Chalmers campus Johanneberg är svårarbetat, och att ha en Chalmersanställd eller -student i nyuppsättningen är oväderligt. Den personen får räkna med att springa runt och öppna dörrar som huvudsyssla under rephelgerna.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Boka in ett besök i RunAn tillsammans med tekniskt kunnig person innan rephelgerna drar igång, för att se hur ljus (och ljud om ni behöver det) fungerar i praktiken. Det är lättare att lösa tekniska frågor i förväg än mitt under en rephelg. Ljusbordet i RunAn har länge varit erkänt krångligt.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Nu är det dags att boka in någon som filmar en föreställning, det är fina minnen i efterhand\\!",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ {
+      "title" : {
+        "sv" : "V-förrådet",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "V-huset heter numera egentligen Samhällsbyggnadshuset, men kallas fortfarande vardagligt för \"V-huset\".",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "FGV:s förråd där är för det mesta välkatalogiserat, med scenkläder samlade i märkta 'resegarderober' per rollfigur. Peruker och skor kan i vissa fall finnas kvar, annars får nya skaffas.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Ingen i nyuppsättningen har normalt eget accesskort till huset, ta gärna med någon anställd som har tillgång, eller ordna access genom Spexrummet/årets directeur (se nedan).",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Tillgång till V-huset/Samhällsbyggnadshuset ska ordnas i god tid via FGV/sittande spex.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Kemiförrådet",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Inventera vilken rekvisita och fonder som finns bevarade. Allt som är  bevarat finns i Kemihusets förråd. Nycklarna förvaras i Spexrummet (se nedan); kontakt sker via årets directeur.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Förråd i RunAn",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Det går att förvara saker i RunAn under föreställningshelgen. Prata med årets Chalmersspex, gå via årets directeur för att få långa nyckel.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Spexrummet",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Spexrummet ligger i Kårhuset och är sittande Chalmersspex egen lokal. Där förvaras nycklarna till förråden i Kemihuset och i Samhällsbyggnadshusets (\"V-husets\") källare. Tillgång ordnas via årets directeur.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Manus, noter och rekvisita",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "FGV bör ha tillgång till både manus och noter, men det är alltid en bra idé att fråga runt direkt bland originalensemblen och orkestermedlemmarna. Folk sparar ofta sina gamla manus och noter privat i decennier.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "En del material kan vara arkiverat hos Landsarkivet, vilket kan ta tid att få ut, och i vissa fall saknas materialet även där.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "FGV har en lista över bevarade fonder (kulisser/dekor), men långt ifrån allt går att identifiera eller är i användbart skick.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Rekvisita finns samlat i Kemiförrådet men är sällan komplett. Räkna med att hitta vissa saker, låna andra som kan funka, och köpa eller bygga nytt. Hur mycket ni behöver komplettera beror på ambitionsnivå och på hur mycket tid, ork och lust detaljen har.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Se över speltiden tidigt. Ett gammalt manus på tre timmar kan vara för långt för en nutida föreställning. Låt regissören och ensemblen gemensamt gå igenom och stryka manuset.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Gräv rätt på föreställningsfilmen och CD med musiken. Dessa finns troligen hos några av originalvästarna, och ibland finns den genom FGV där man har tillgång om man är medlem eller nyuppsättning.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    } ]
+  }, {
+    "title" : {
+      "sv" : "F. Repetitioner",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Dokumentera processen löpande (bilder, film), både för roliga minnen, lärdomar och för framtida marknadsföring.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Diskutera kvalitet och ambition öppet: det som var roligt originalåret är inte automatiskt roligt idag. Ge regissören stort mandat att uppdatera manus efter behov.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Chalmers hemsida har en lokalkarta där man kan hitta korrekta beteckningar på lektionssalar (t.ex. SB-M500 och SB-L516 i Samhällsbyggnadshuset/\"V-huset\", som Snorre använde för stor respektive liten sal).",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Teknikens Ekonomi och Organisation (TEO, i Vasa A) är ett alternativ värt att undersöka, och troligen en bättre replokal: närmare mellan orkester, ensemble och mat, bättre akustik, och närmare till kärnområdet och Kemiförrådet där Detaljen håller till.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Bokning av lokaler i Kårhuset (t.ex. Scaniasalen med intilliggande musikrum) har tidigare skett via kårens VD.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Boka in sminkcoachning på genrepshelgen: ta med några yngre, nuvarande spexare för att lära de återvändande ensemblisterna sminka sig rätt igen. Det sitter sällan kvar i fingrarna efter 20 till 30 år.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Sträva efter en stor lokal för gemensam orkester-/ensemblerep samt två mindre lokaler för manusrep och mat vid varje rephelg.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ {
+      "title" : {
+        "sv" : "Mat och dryck under rephelgerna",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Räkna med minst baguetter eller motsvarande till lunch, samt kaffe, frukt och bullar att äta av under dagen. Det går åt mycket energi för alla som ska vara koncentrerade och kreativa under två långa arbetsdagar, så lagad mat är att föredra – hjälps gärna åt att förbereda pastasallader med bröd, chili con carne eller liknande. Ta med kaffebryggare, termoas och värmeplatta. Mycket flaskvatten och läsk brukar också gå åt.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Kalasmat på lördagskvällen kan med fördel vara enkel, catering eller till och med pizza någon helg, snarare än något som kräver mycket arbete av er själva. Under rephelgerna har ni har fullt upp med mathantering under dagtid, så ger er själva lite ledigt från det på lördagskvällen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Alkoholreglerna för lokalen (sprittillstånd) måste kollas separat för detta interna lördagskalas under rephelgen, inte bara för det stora kalaset efter föreställningen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Internkalas under rephelgerna",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TEXT",
+        "text" : {
+          "sv" : "Skilt från det stora kalaset efter föreställningen (se kapitel B) är det vanligt att ha ett mindre, internt kalas på lördagskvällen under varje rephelg.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Kolla om er egen sektion erbjuder gratis eller kraftigt rabatterad lokal till gamla sektionsingenjörer, flera sektioner har den typen av förmåner för alumner, men allt fler sektioner hyr numera bara ut till egna medlemmar, så bekräfta aktuellt läge.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Att låna lokal av årets spex är ofta den enklaste vägen för dessa mindre helgkalas, och ett bra tillfälle att stärka samarbetet med dem. Spexet håller ofta till i Kartongen, i Holtermanska (ingång här: [https://maps.app.goo.gl/J8QMLnwxmHprocjS8](https://maps.app.goo.gl/J8QMLnwxmHprocjS8)). Årets directeur kan tala om vad som gäller i fråga om nycklar, larm, bokning och klagomål från grannarna på oljud mitt i natten.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Ett gemensamt internkalas tillsammans med årets västar brukar vara uppskattat.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    } ]
+  }, {
+    "title" : {
+      "sv" : "G. Marknadsföring och biljetter",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Starta marknadsföringen tidigt, det är svårare att nå ut idag än vid originaluppsättningen. Var kreativa.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Valet av spellokal och festlokal styr en stor del av hur biljettförsäljningen behöver administreras, ta med det i planeringen tidigt.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Ett gammalt program kan återanvändas som grund för nytryck, eller göras om helt. Tomma originalplanscher och programblad finns för de flesta spex från senare tid i förrådet i Samhällsbyggnadshusets källare.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ {
+      "title" : {
+        "sv" : "FGV hemsida",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Man väljer själv vad man vill publicera, men traditionellt innehåller det: en logotyp eller bild, några lättsamma rader om spexet, datum för föreställningar, eventuella nyheter, kontaktuppgifter till directeuren, och en länk till biljettsidan när den finns.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Samma material skickas även till det sittande Chalmersspexet för publicering på chalmersspexet.se, under fliken \"nyuppsättningar\".",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "FGV maillista och nyhetsbrev",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Administreras av dokumentationsansvarig, kontaktuppgifter finns på fgv.nu.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Chalmersspexets hemsida och sociala medier",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Chalmersspexets hemsida administreras av sittande Chalmersspex, se chalmersspexet.se.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Årets Chalmersspex har tillgång till Chalmersspexets eget Facebook-konto, men det är deras, och nyuppsättningen bör inte lägga sig i det.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "FGV har ett eget Facebook-konto och kan hjälpa till med events och utskick kopplade till nyuppsättningen.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Biljetter (Nortic)",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Nortic.se är FGV:s huvudalternativ och används oftast för biljetter till både föreställning och kalas.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Nortic är dock relativt dyrt, tjänsten tar betalt för en rad funktioner som ett spex normalt inte behöver. Gå igenom vilka funktioner som faktiskt krävs innan produktionen sätts upp, för att undvika att betala för sådant som inte används.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Jubileumskommittén ansluter nyuppsättningen till Nortic och delar ut inloggningsuppgifter. Nyuppsättningen startar och administrerar sedan själv sin egen produktion på Nortic.se, det är inte alltid enkelt, så ta gärna hjälp av Jubileumskommittén vid uppstart.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Det går att använda andra biljettlösningar om man vill, men då får man rigga det helt själv.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Som arrangör kan man ofta sälja biljetter till egna kontakter innan lokalen (t.ex. Konserthuset) släpper biljetterna till allmänheten. Det är ett bra sätt att säkra en stor del av salongen till nyuppsättningens eget nätverk innan resten går ut brett.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Överväg att ge årets spex möjlighet att förhandsboka biljetter, både till föreställningen och till kalaset, som en gest i samarbetet.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    }, {
+      "title" : {
+        "sv" : "Spons",
+        "en" : null
+      },
+      "items" : [ {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Sponsring kan hjälpa till att täcka kostnader men har blivit svårare att ordna på senare år. Det enklast eär att hitta spons hos västar som har egna företag eller positioner som möjliggör sponsring.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "TIP",
+        "text" : {
+          "sv" : "Här får man vara kreativ\\! Fråga till exempel tidigare spexare om kvarvarande kontakter, t.ex. en spexares kompis som levererade sitt företags egentillverkade punsch mot en annons i programmet.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      }, {
+        "type" : "REQUIREMENT",
+        "text" : {
+          "sv" : "Sponsorer ska faktureras enligt gällande fakturaadress, och underlag ska sparas som bokföringsunderlag.",
+          "en" : null
+        },
+        "_skip" : null,
+        "_note" : null
+      } ],
+      "_skip" : null
+    } ]
+  }, {
+    "title" : {
+      "sv" : "H. Föreställnings- och kalashelgen",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Kalaset är en lika stor apparat att bemanna och genomföra som föreställningen. Säkerställ att tillräckligt många i teamet är schemalagda för båda under helgen, inte bara för själva föreställningen. Har ni en produktionschef är det hens jobb att göra detta.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Nyckelkorten och teknikkunskapen från förberedelserna i kapitel E gör själva helgen betydligt smidigare, se till att rätt personer har koll på både access och teknik på plats.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Till stora kalaset kan det krävas bokning av scen och ljudanläggning som klarar flera mikrofoner, det är lätt att missa.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ ]
+  }, {
+    "title" : {
+      "sv" : "I. Eventuell turné (frivilligt)",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TEXT",
+      "text" : {
+        "sv" : "Frågan om turné dyker ofta upp i stunden, gärna under kalaset efter föreställningen, när stämningen är på topp och någon i publiken minns en gammal turné med värme. För direktionen är det ett lika stort jobb som att rådda föreställningshelgen, och riskerna är större. Det är därför helt legitimt att tacka nej.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Kolla först att en eventuell turné inte krockar med årets spex egen turné, det är samma typ av tajmningsfråga som i kapitel A, fast tillämpad på en annan ort.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "En turné är mycket svårare att få ihop utan någon lokal kontakt på turnéorten som kan vara behjälplig på plats, med allt från lokalbokning till praktiska detaljer under själva besöket.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Den ekonomiska kalkylen för en turné är svårbedömd, särskilt hur många biljetter som går att sälja på en ny ort där ni inte har samma nätverk som hemma.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Det är fullt rimligt att välja bort turnén och i stället avsluta med föreställningen och kalaset som en lyckad final, snarare än att riskera en osäker efterföljare på de fina minnen ni redan skapat.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ ]
+  }, {
+    "title" : {
+      "sv" : "J. Stänga nyuppsättningen",
+      "en" : null
+    },
+    "items" : [ {
+      "type" : "TIP",
+      "text" : {
+        "sv" : "Det finns ingen fast mall för den ekonomiska redovisningen, men material och exempel från tidigare nyuppsättningar går att få via Jubileumskommittén.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Nyuppsättningen ska lämna in ekonomiskt resultat och underlag till Jubileumskommittén (nås via FGV, se fgv.nu) så snart de ekonomiska aktiviteterna är avslutade, t.ex. när sista fakturan för filminspelning eller en eventuell turné är betald.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "FGV:s medlemsavgifter för samtliga deltagare ska betalas, budgetera för att alla i nyuppsättningen erbjuds ett års betalt medlemskap i FGV. Det ger FGV bättre möjlighet att hålla kontakt med gamla västar, bland annat via uppdaterade kontaktuppgifter.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Ett eventuellt lån från FGV/JK ska återbetalas.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Ett ekonomiskt överskott ska hanteras enligt beslut av nyuppsättningens direktion, antingen doneras till FGV/JK eller användas exempelvis till kortafton, enligt överenskommelse. Överskottet kan gå till medlemsavgifter för västarna i FGV, ett gemensamt kalas med årets spex, en gemensam lunch, eller in i JK:s ekonomi inför nästa jubileum.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "Om vinsten inte räcker för att betala tillbaka lånet är det nyuppsättningens samtliga deltagare som kollektivt ansvarar för att täcka återbetalningen. Detta ska kommuniceras tydligt till alla deltagare innan kostnader dras.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "En ekonomisk redovisning ska lämnas in i efterhand med enklast möjliga bokföringsunderlag (t.ex. kvitton och underlag sorterade och summerade per kategori) till Jubileumskommittén.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    }, {
+      "type" : "REQUIREMENT",
+      "text" : {
+        "sv" : "En uppdaterad adresslista över samtliga deltagare i nyuppsättningen ska lämnas in till FGV.",
+        "en" : null
+      },
+      "_skip" : null,
+      "_note" : null
+    } ],
+    "sections" : [ ]
+  } ]
+}

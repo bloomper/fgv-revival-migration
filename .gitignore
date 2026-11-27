@@ -1,0 +1,20 @@
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+**/*.log
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+
+### VS Code ###
+.vscode/
+
+# What apply and try answered; the proposal itself (work/guide.json) is kept, as reviewed
+/work/results/
+
+# Secrets for bin/migrate.sh
+/bin/migrate.env
