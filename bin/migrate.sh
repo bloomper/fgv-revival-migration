@@ -3,11 +3,15 @@
 #   bin/migrate.sh propose
 #   bin/migrate.sh try
 # Build first: ./gradlew bootJar. Settings come from migrate.env next to this script (see migrate.env.example).
+# DOCKER_NETWORK joins the container to that Docker network (default: bridge), to reach Keycloak and Nyuppsättning on
+# the same host by their container names (staging, where Cloudflare Access is in front of every hostname; see README):
+#   DOCKER_NETWORK=fgv-staging bin/migrate.sh try
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")/.." && pwd)"
 
 exec docker run --rm -i \
+  --network "${DOCKER_NETWORK:-bridge}" \
   --user "$(id -u):$(id -g)" \
   --env-file "$here/bin/migrate.env" \
   -e WORK_ROOT=/repo/work \

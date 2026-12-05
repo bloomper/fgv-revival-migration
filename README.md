@@ -71,6 +71,24 @@ Against staging or production, build with `./gradlew bootJar`, fill in `bin/migr
 `bin/migrate.sh try`, `bin/migrate.sh apply`, or `java -jar build/libs/fgv-revival-migration-1.0.0.jar` with the
 same variables.
 
+Against staging, where Cloudflare Access is in front of every hostname: run `bin/migrate.sh` on the staging server,
+joined to the shared Docker network that `fgv-infra-deploy` and `fgv-revival-deploy` use:
+
+```
+DOCKER_NETWORK=fgv-staging bin/migrate.sh try
+```
+
+In `bin/migrate.env`, point the URLs at the containers, and use the staging client's secret:
+
+```
+KEYCLOAK_TOKEN_URL=http://keycloak-server:8080/auth/realms/fgv/protocol/openid-connect/token
+REVIVAL_GRAPHQL_URL=http://revival-api:8080/api/graphql
+```
+
+Keycloak's hostname is fixed (`KC_HOSTNAME`), so a token fetched from inside the network carries the public issuer
+that Nyuppsättning expects. The same works on production (`DOCKER_NETWORK=fgv-production`), though the public URLs
+do too.
+
 Nyuppsättning accepts tokens only from the clients in `API_SECURITY_AUTHORIZED_PARTIES`. For the run, set it to
 `fgv-revival,fgv-revival-migration` in `fgv-revival-deploy`'s `.env` and `docker compose up -d` (*The guide* in its
 README), and set it back afterwards.
